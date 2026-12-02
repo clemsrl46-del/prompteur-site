@@ -1,0 +1,22 @@
+:root{--fond:#0B0B0F;--carte:#17171D;--bordure:#26262E;--texte:#FFFFFF;--gris:#9A9AA5;--accent:#FF3B5C}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:Nunito,system-ui,-apple-system,sans-serif;color:var(--texte);background:var(--fond);line-height:1.6;font-size:17px}
+a{color:var(--accent)}
+header.top{border-bottom:1px solid var(--bordure);padding:14px 16px}
+header.top a{display:inline-flex;align-items:center;gap:10px;color:var(--texte);text-decoration:none;font-weight:800;font-size:20px}
+.pastille{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:10px;background:var(--accent);font-size:18px}
+main{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+.carte{background:var(--carte);border:1px solid var(--bordure);border-radius:24px;padding:24px}
+.doc h1{font-weight:800;font-size:30px;line-height:1.2;margin:0 0 8px}
+.doc h2{font-weight:800;color:var(--accent);font-size:20px;margin:28px 0 6px}
+.doc p,.doc li{overflow-wrap:anywhere}
+.doc .date{color:var(--gris);margin-top:0}
+.hero{text-align:center;padding:56px 16px 40px}
+.hero .pastille{width:96px;height:96px;border-radius:22px;font-size:48px;margin-bottom:16px}
+.hero h1{font-weight:800;font-size:clamp(36px,10vw,56px);margin:0 0 10px;line-height:1.1}
+.hero p{font-size:20px;font-weight:700;margin:0 auto;max-width:460px;color:var(--gris)}
+.contact{text-align:center}
+.contact h2{font-weight:800;margin:0 0 6px}
+footer{max-width:720px;margin:0 auto;padding:0 16px 40px;font-size:15px;text-align:center;color:var(--gris)}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-bottom:10px}
+footer a{font-weight:700;text-decoration:none}
